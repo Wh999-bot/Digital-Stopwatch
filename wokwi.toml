@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = "build/FinalProject.uf2"
+elf = "build/FinalProject.elf"
